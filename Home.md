@@ -2,7 +2,7 @@
 
 The mean shift algorithm and its C++ implementation are by Chris M. Christoudias and Bogdan Georgescu. The PyMeanShift extension provides a Python interface  to the meanshift C++ implementation using Numpy arrays.  For more information, see the wiki page on [implementation notes](ImplementationNotes.md).
 
-Installation instructions can be found on the [Install](wiki/Install.md) wiki page. Examples of mean shift image segmentation with different parameters values are presented on the [Examples](Examples.md) wiki page. Bugs report can be submitted using the [Issues](http://code.google.com/p/pymeanshift/issues/list) page.
+Installation instructions can be found on the [Install](wiki/Install) wiki page. Examples of mean shift image segmentation with different parameters values are presented on the [Examples](Examples.md) wiki page. Bugs report can be submitted using the [Issues](http://code.google.com/p/pymeanshift/issues/list) page.
 
 
 Code example with OpenCV:
