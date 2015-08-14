@@ -12,21 +12,13 @@ To install PyMeanShift from the **source code** (source package or Git repositor
 
 # Install #
 
-## Binary packages ##
-
-  * **Linux**: No binary package available for now (coming soon).
-  * **MacOS X**: No binary package available. If someone would like to provide binary packages for MacOS X, let me know by posting a new issue on the [Issues](http://code.google.com/p/pymeanshift/issues) page.
-  * **Windows**: Installers are available in the [Downloads](http://code.google.com/p/pymeanshift/downloads) section. Choose the one that **matches your Python version**: 32 bits (win32) or 64 bits (win-amd64). If you have Python 32 bits installed on a Windows 64 bits OS, you need the 32 bits (win32) version of the extension.
-
-## Source code ##
-
   1. The Python extension is compiled as follows:
-    * **Linux** and **MacOS X** (in a terminal window):
+    **Linux** and **MacOS X** (in a terminal window):
 ```bash
 cd path-to-pymeanshift-sources
 ./setup.py build
 ```
-    * **Windows** (at the command prompt):
+    **Windows** (at the command prompt):
 ```bash
 cd path-to-pymeanshift-sources
 python setup.py build
