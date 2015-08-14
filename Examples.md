@@ -22,7 +22,6 @@ Here are some examples where the value of the parameters _spatial\_radius_, _ran
 <i>spatial_radius</i>=2, <i>range_radius</i>=2, <i>min_density</i>=20
 <img src='https://github.com/fjean/pymeanshift/blob/master/examples/example-2-2-20.png' border='0' width='360px' />
 </td>
-</tr>
 <td cellpadding='0' align='center' cellspacing='0' valign='top'>
 <i>spatial_radius</i>=2, <i>range_radius</i>=2, <i>min_density</i>=300
 
