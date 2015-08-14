@@ -45,16 +45,16 @@ my_segmenter.min_density = 50
 ```
 
 <table cellpadding='0' border='0' align='left' cellspacing='0' width='75%'>
-<blockquote><tr cellpadding='0' cellspacing='0'>
-<blockquote><td cellpadding='0' align='center' cellspacing='0'><b>Original image</b></td>
-<td cellpadding='0' align='center' cellspacing='0'><b>Segmented image</b></td>
-</blockquote></tr>
 <tr cellpadding='0' cellspacing='0'>
-<blockquote><td cellpadding='0' align='center' cellspacing='0' valign='top'>
-<blockquote><img src='http://wiki.pymeanshift.googlecode.com/hg/Examples.img/example-orig.jpg' border='0' width='360px' />
-</blockquote></td>
+<td cellpadding='0' align='center' cellspacing='0'><b>Original image</b></td>
+<td cellpadding='0' align='center' cellspacing='0'><b>Segmented image</b></td>
+</tr>
+<tr cellpadding='0' cellspacing='0'>
+<td cellpadding='0' align='center' cellspacing='0' valign='top'>
+<img src='http://github.com/fjean/pymeanshift/blob/master/examples/example-orig.jpg' border='0' width='360px' />
+</td>
 <td cellpadding='0' align='center' cellspacing='0'>
-<blockquote><img src='http://wiki.pymeanshift.googlecode.com/hg/Examples.img/example-6-4_5-50.png' border='0' width='360px' />
-</blockquote></td>
-</blockquote></tr>
+<img src='http://github.com/fjean/pymeanshift/blob/master/examples/example-6-4_5-50.png' border='0' width='360px' />
+</td>
+</tr>
 </table>
