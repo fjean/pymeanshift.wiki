@@ -1,4 +1,4 @@
-# Prerequisites #
+## Prerequisites ##
 
 To install PyMeanShift from the **source code** (source package or Git repository), Python 2.7 (or 3.2) and Numpy development headers are required:
   * On recent Debian-based (ex. Ubuntu) Linux distributions, the Python  headers are provided by the package _python-dev_ (2.7) or _python3-dev_ (3.2); The Numpy headers are provided by the package _python-numpy-dev_ (2.7) or _python3-numpy-dev_ (3.2).
@@ -10,7 +10,7 @@ To install PyMeanShift from the **source code** (source package or Git repositor
 
 ---
 
-# Install #
+## Build and Install ##
 
   1. The Python extension is compiled as follows:
     * **Linux** and **MacOS X** (in a terminal window):
