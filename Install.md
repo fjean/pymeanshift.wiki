@@ -26,25 +26,25 @@ To install PyMeanShift from the **source code** (source package or Git repositor
   2. The wrapper module and the extension can be installed as follows:
     * Systemwide, for all users (admin privileges are needed):
       * **Linux** and **MacOS X** (in a terminal window):
-```bash
-sudo ./setup.py install
-```
+      ```bash
+      sudo ./setup.py install
+      ```
       * **Windows** (at the command prompt, from an admin account):
-```bash
-python setup.py install
-```
+      ```bash
+      python setup.py install
+      ```
     * For one user only:
       * **Linux** and **MacOS X** (in a terminal window):
-```bash
-./setup.py install --user
-```
+      ```bash
+      ./setup.py install --user
+      ```
       * **Windows** (at the command prompt):
-```bash
-python setup.py install --user
-```
-  1. If everything went fine, it should be possible to import the _pymeanshift_ module in Python code. The module provides a function named _segment_ and a class named _Segmenter_.
+      ```bash
+      python setup.py install --user
+      ```
+  3. If everything went fine, it should be possible to import the _pymeanshift_ module in Python code. The module provides a function named _segment_ and a class named _Segmenter_.
 
-> Code example with OpenCV:
+Code example with OpenCV:
 ```python
 import cv2
 import pymeanshift as pms
@@ -55,7 +55,7 @@ original_image = cv2.imread("example.png")
                                                               range_radius=4.5, min_density=50)
 ```
 
-> Code example with PIL:
+Code example with PIL:
 ```python
 from PIL import Image
 import pymeanshift as pms
@@ -66,7 +66,7 @@ original_image = Image.open("example.png")
                                                               range_radius=4.5, min_density=50)
 ```
 
-> Code example using the Segmenter class:
+Code example using the Segmenter class:
 ```python
 import pymeanshift as pms
 
