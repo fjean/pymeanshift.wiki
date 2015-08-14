@@ -51,10 +51,10 @@ my_segmenter.min_density = 50
 </tr>
 <tr cellpadding='0' cellspacing='0'>
 <td cellpadding='0' align='center' cellspacing='0' valign='top'>
-<img src='http://github.com/fjean/pymeanshift/blob/master/examples/example-orig.jpg' border='0' width='360px' />
+<img src='https://github.com/fjean/pymeanshift/blob/master/examples/example-orig.jpg' border='0' width='360px' />
 </td>
 <td cellpadding='0' align='center' cellspacing='0'>
-<img src='http://github.com/fjean/pymeanshift/blob/master/examples/example-6-4_5-50.png' border='0' width='360px' />
+<img src='https://github.com/fjean/pymeanshift/blob/master/examples/example-6-4_5-50.png' border='0' width='360px' />
 </td>
 </tr>
 </table>
