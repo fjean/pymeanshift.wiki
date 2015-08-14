@@ -14,17 +14,16 @@ To install PyMeanShift from the **source code** (source package or Git repositor
 
   1. The Python extension is compiled as follows:
     * **Linux** and **MacOS X** (in a terminal window):
-```bash
-cd path-to-pymeanshift-sources
-./setup.py build
-```
-
+    ```bash
+    cd path-to-pymeanshift-sources
+    ./setup.py build
+    ```
     * **Windows** (at the command prompt):
-```bash
-cd path-to-pymeanshift-sources
-python setup.py build
-```
-  1. The wrapper module and the extension can be installed as follows:
+    ```bash
+    cd path-to-pymeanshift-sources
+    python setup.py build
+    ```
+  2. The wrapper module and the extension can be installed as follows:
     * Systemwide, for all users (admin privileges are needed):
       * **Linux** and **MacOS X** (in a terminal window):
 ```bash
