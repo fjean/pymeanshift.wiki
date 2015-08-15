@@ -9,6 +9,7 @@ The mean shift algorithm and its C++ implementation are by Chris M. Christoudias
   * rlist.h
   * tdef.h
   * MSReadme.txt
+
 See the file MSReadme.txt in the PyMeanShift sources for more information. These files were obtained from the Blepo computer vision library (http://www.ces.clemson.edu/~stb/blepo/).
 
 For details on the mean shift algorithm, see the following paper:
