@@ -1,4 +1,4 @@
-The mean shift algorithm and its C++ implementation are by Chris M. Christoudias and Bogdan Georgescu. The PyMeanShift extension provides the "glue" that is necessary in order to use this C++ implementation with Numpy arrays in Python. In PyMeanShift source code, the Christoudias and Georgescu implementation of the mean shift algorithm consists in the following files:
+The mean shift algorithm and its C++ implementation are by Chris M. Christoudias and Bogdan Georgescu. The PyMeanShift extension provides the "glue" that is necessary in order to use this C++ implementation with Numpy arrays in Python. In PyMeanShift source code, the Christoudias and Georgescu implementation of the mean shift algorithm consists of the following files:
   * ms.h
   * ms.cpp
   * msImageProcessor.cpp
